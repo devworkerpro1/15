@@ -1,0 +1,29 @@
+{
+  "Meeting Note": {
+    "scope": "markdown",
+    "prefix": "mtg",
+    "body": [
+      "# ${1:Meeting title} - ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}",
+      "",
+      "**Type** ${2|Standup,Planning,Retro,One-on-one|}",
+      "**Attendees:** ${3:names}",
+      "",
+      "## Agenda",
+      "- ${4:topic}",
+      "",
+      "## Decisions",
+      "- ${5:decision}",
+      "",
+      "## Action Items",
+      "- [ ] ${6:task} - @${7:owner}",
+      "- [ ] ${8:task} - @${9:owner}",
+      "",
+      "$0"
+    ]
+  },
+  "Action Item": {
+    "scope": "markdown",
+    "prefix": "act",
+    "body": "- [ ] ${1:task} - @${2:owner} (due ${3:date})"
+  }
+}

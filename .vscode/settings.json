@@ -1,0 +1,7 @@
+{
+  "[markdown]": {
+    "editor.tabCompletion": "on",
+    "editor.wordWrap": "on"
+  },
+  "files.autoSave": "off"
+}
